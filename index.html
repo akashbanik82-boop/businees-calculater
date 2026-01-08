@@ -1,0 +1,108 @@
+<html>
+<head>
+<title> POEM </title>
+</head>
+<body>
+<center>
+<h1> A Life with No Color </h1>
+
+<p>
+Our world of innocence was caught unaware,<br>
+Taunted by a malicious nightmare,<br>
+Locked inside for the foreseeing future,<br>
+An experiment gone wrong; a distorted sculpture.<br>
+</p>
+
+<p>
+We wait through day for that word of relief,<br>
+Citizens spiral into psychotic belief,<br>
+“Lives have been lost” says the newspaper ad,<br>
+Coronavirus is sending people mad.<br>
+</p>
+
+<p>
+Where to go; what to do,<br>
+We try our best to struggle through,<br>
+The roads are clear from cars and bikes,<br>
+No long walks or country hikes.<br>
+</p>
+
+<p>
+Isolated from family and friends,<br>
+Trapped inside till the crisis ends,<br>
+Can we survive this helpless attack?,<br>
+A life with no colour: only black.<br>
+</p>
+
+</center>
+</body>
+</head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Business Profit Calculator for Any Industry in India</title>
+  <meta name="description" content="Free business profit & MSME subsidy calculator for manufacturing, trading and service businesses in India.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: Arial; background:#f7f7f7; padding:20px; }
+    .box { background:#fff; padding:20px; max-width:700px; margin:auto; border-radius:8px; }
+    input, select, button { width:100%; padding:10px; margin:8px 0; }
+    button { background:#007bff; color:#fff; border:none; cursor:pointer; }
+    .result { background:#eef; padding:15px; margin-top:15px; }
+    .toggle button { width:49%; }
+  </style>
+</head>
+
+<body>
+
+<div class="box">
+  <h1>Business Profit & Subsidy Calculator</h1>
+  <p>For any industry – manufacturing, trading & services (India)</p>
+
+  <div class="toggle">
+    <button onclick="showSimple()">Simple Mode</button>
+    <button onclick="showAdvanced()">Advanced Mode</button>
+  </div>
+
+  <!-- SIMPLE MODE -->
+  <div id="simple">
+    <h3>Simple Profit Calculator</h3>
+    <input id="sales" type="number" placeholder="Monthly Sales (₹)">
+    <input id="expenses" type="number" placeholder="Monthly Expenses (₹)">
+    <button onclick="calcSimple()">Calculate</button>
+    <div id="simpleResult" class="result"></div>
+  </div>
+
+  <!-- ADVANCED MODE -->
+  <div id="advanced" style="display:none;">
+    <h3>Advanced Business Calculator</h3>
+
+    <select id="industry">
+      <option>Manufacturing</option>
+      <option>Trading</option>
+      <option>Service</option>
+    </select>
+
+    <input id="raw" type="number" placeholder="Raw Material Cost (₹)">
+    <input id="labour" type="number" placeholder="Labour Cost (₹)">
+    <input id="electricity" type="number" placeholder="Electricity & Utilities (₹)">
+    <input id="rent" type="number" placeholder="Rent & Overheads (₹)">
+    <input id="emi" type="number" placeholder="Loan EMI (₹)">
+    <input id="investment" type="number" placeholder="Total Investment (₹)">
+    <input id="advSales" type="number" placeholder="Monthly Sales (₹)">
+
+    <button onclick="calcAdvanced()">Calculate</button>
+    <div id="advancedResult" class="result"></div>
+
+    <p><b>⬇️ Download Detailed Business Report (₹499)</b></p>
+  </div>
+
+  <p style="font-size:12px;margin-top:20px;">
+    Disclaimer: Results are indicative estimates, not financial or legal advice.
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
